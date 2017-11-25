@@ -10,7 +10,11 @@ At the moment, no update site is available to download `etos` directly from Ecli
 
 Once the repository is cloned locally, you can use the command `mvn package` to build the update site automatically.
 
+Further explanations can be found on the [dedicated page](https://github.com/KazeJiyu/etos/wiki/Installation).
+
 ## Use
 Once the `Ecore To Scala Module IDE` feature is installed into Eclipse IDE, right-click on a `.genmodel` file, select the `Acceleo Model to Text` menu item, then `Generate Ecore to Scala`.
 
 The generated Scala files should be in the `src-gen` folder.
+
+Further explanations can be found on the [dedicated page](https://github.com/KazeJiyu/etos/wiki/Use).
