@@ -2,6 +2,6 @@
 2. [Installation](https://github.com/KazeJiyu/etos/wiki/Installation)
    1. [Prerequisite](https://github.com/KazeJiyu/etos/wiki/Installation#prerequisite)
    2. [Generate an update site](https://github.com/KazeJiyu/etos/wiki/Installation#generate-an-update-site)
-   3. [Install etos from the update site](https://github.com/KazeJiyu/etos/wiki/Installation#install-etos-from-the-update-site)
+   3. [Install from the update site](https://github.com/KazeJiyu/etos/wiki/Installation#install-etos-from-the-update-site)
 3. [Use](https://github.com/KazeJiyu/etos/wiki/Use)
    1. [From Eclipse IDE](https://github.com/KazeJiyu/etos/wiki/Use#from-eclipse-ide)
